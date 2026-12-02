@@ -1,0 +1,15 @@
+﻿order_id,product_id,product_name,quantity,unit_price_sar
+ORD-50001,P1001,Apple iPhone 16 Pro (256GB),1,4799
+ORD-50002,P2001,"Apple MacBook Air 13-inch (M4, 2025)",1,4199
+ORD-50002,P8001,Anker 737 Power Bank (PowerCore 24K),1,549
+ORD-50003,P4001,Sony WH-1000XM5,1,1399
+ORD-50004,P1002,Samsung Galaxy A56 5G (8GB/256GB),2,1699
+ORD-50005,P6001,"Samsung 55"" QLED 4K Q60D Smart TV (2024)",1,2499
+ORD-50006,P5001,"Samsung Galaxy Watch7 (44mm, Bluetooth)",1,1149
+ORD-50007,P1003,Samsung Galaxy Z Fold6 (512GB),1,7699
+ORD-50008,P4002,Apple AirPods Pro 2 (USB-C),1,949
+ORD-50009,P2003,Lenovo IdeaPad Slim 3 15AMN8,1,2199
+ORD-50010,P3001,"Samsung Galaxy Tab S9 FE (Wi-Fi, 128GB)",1,1699
+ORD-50010,P5002,Xiaomi Smart Band 9,1,179
+ORD-50011,P2002,ASUS ROG Zephyrus G16 (2024) GU605MI,1,9499
+ORD-50012,P7001,JBL Flip 6,2,499

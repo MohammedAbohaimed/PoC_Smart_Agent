@@ -1,0 +1,36 @@
+﻿order_id,timestamp,status,location,note
+ORD-50001,2026-11-20T10:15:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50001,2026-11-21T09:00:00+03:00,SHIPPED,Riyadh warehouse,Handed to SMSA
+ORD-50001,2026-11-22T08:30:00+03:00,OUT_FOR_DELIVERY,Riyadh,With courier
+ORD-50001,2026-11-22T14:10:00+03:00,DELIVERED,Riyadh,Delivered to customer
+ORD-50002,2026-11-28T18:40:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50002,2026-11-30T11:00:00+03:00,SHIPPED,Riyadh warehouse,Handed to Aramex
+ORD-50002,2026-12-01T22:00:00+03:00,IN_TRANSIT,Jeddah hub,Arrived at destination hub
+ORD-50003,2026-11-18T12:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50003,2026-11-19T10:30:00+03:00,SHIPPED,Riyadh warehouse,Handed to SPL
+ORD-50003,2026-11-21T07:45:00+03:00,IN_TRANSIT,Dammam sorting centre,Held: high volume
+ORD-50004,2026-12-01T20:05:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50004,2026-12-02T09:00:00+03:00,PROCESSING,Riyadh warehouse,Being packed
+ORD-50005,2026-11-25T15:20:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50005,2026-11-27T10:00:00+03:00,SHIPPED,Riyadh warehouse,"Large item, two-person delivery"
+ORD-50005,2026-12-02T08:15:00+03:00,OUT_FOR_DELIVERY,Riyadh,"With courier, arrives 12:00-16:00"
+ORD-50006,2026-11-10T09:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50006,2026-11-11T13:00:00+03:00,SHIPPED,Riyadh warehouse,Handed to Aramex
+ORD-50006,2026-11-13T17:30:00+03:00,DELIVERED,Jeddah,Delivered to customer
+ORD-50007,2026-11-30T11:11:00+03:00,ORDER_PLACED,Online,Pre-order confirmed
+ORD-50008,2026-11-15T16:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50008,2026-11-16T09:30:00+03:00,CANCELLED,Online,Cancelled by customer
+ORD-50008,2026-11-20T10:00:00+03:00,REFUNDED,Online,Full amount refunded to Mada card
+ORD-50009,2026-11-05T14:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50009,2026-11-06T10:00:00+03:00,SHIPPED,Riyadh warehouse,Handed to SMSA
+ORD-50009,2026-11-08T12:40:00+03:00,DELIVERED,Medina,Delivered to customer
+ORD-50009,2026-11-27T09:00:00+03:00,RETURN_RECEIVED,Riyadh warehouse,Return inspected: defect confirmed
+ORD-50010,2026-11-26T19:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50010,2026-11-27T11:00:00+03:00,PARTIALLY_SHIPPED,Riyadh warehouse,"Band shipped, tablet pending stock"
+ORD-50010,2026-11-29T13:20:00+03:00,PARTIALLY_DELIVERED,Riyadh,Band delivered
+ORD-50011,2026-11-12T10:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50011,2026-11-13T12:00:00+03:00,SHIPPED,Riyadh warehouse,Handed to SPL
+ORD-50011,2026-11-16T15:00:00+03:00,DELIVERED,Abha,Delivered to customer
+ORD-50012,2026-11-22T08:00:00+03:00,ORDER_PLACED,Online,Order confirmed
+ORD-50012,2026-11-23T10:00:00+03:00,SHIPPED,Riyadh warehouse,Handed to SPL
+ORD-50012,2026-11-24T06:30:00+03:00,IN_TRANSIT,Mecca hub,Last scan

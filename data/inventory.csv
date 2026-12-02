@@ -1,0 +1,16 @@
+﻿product_id,product_name,status,stock_riyadh,stock_jeddah,stock_dammam,total_stock,expected_restock_date,preorder_available,note,last_updated
+P1001,Apple iPhone 16 Pro (256GB),IN_STOCK,42,18,9,69,,False,,2026-12-02T08:00:00+03:00
+P1002,Samsung Galaxy A56 5G (8GB/256GB),LOW_STOCK,3,0,2,5,2026-12-10,False,,2026-12-02T08:00:00+03:00
+P1003,Samsung Galaxy Z Fold6 (512GB),OUT_OF_STOCK,0,0,0,0,2026-12-20,True,,2026-12-02T08:00:00+03:00
+P2001,"Apple MacBook Air 13-inch (M4, 2025)",IN_STOCK,25,14,7,46,,False,,2026-12-02T08:00:00+03:00
+P2002,ASUS ROG Zephyrus G16 (2024) GU605MI,OUT_OF_STOCK,0,0,0,0,2027-01-15,True,,2026-12-02T08:00:00+03:00
+P2003,Lenovo IdeaPad Slim 3 15AMN8,IN_STOCK,60,35,20,115,,False,,2026-12-02T08:00:00+03:00
+P3001,"Samsung Galaxy Tab S9 FE (Wi-Fi, 128GB)",LOW_STOCK,4,1,0,5,2026-12-08,False,,2026-12-02T08:00:00+03:00
+P3002,"Samsung Galaxy Tab S9 Ultra (Wi-Fi, 256GB)",DISCONTINUED,0,0,0,0,,False,No longer stocked by our store (newer Galaxy Tab S10 Ultra model exists); suggest Samsung Galaxy Tab S9 FE (P3001) as an alternative.,2026-12-02T08:00:00+03:00
+P4001,Sony WH-1000XM5,IN_STOCK,30,22,11,63,,False,,2026-12-02T08:00:00+03:00
+P4002,Apple AirPods Pro 2 (USB-C),OUT_OF_STOCK,0,0,0,0,2026-12-05,False,,2026-12-02T08:00:00+03:00
+P5001,"Samsung Galaxy Watch7 (44mm, Bluetooth)",IN_STOCK,15,9,6,30,,False,,2026-12-02T08:00:00+03:00
+P5002,Xiaomi Smart Band 9,IN_STOCK,80,40,25,145,,False,,2026-12-02T08:00:00+03:00
+P6001,"Samsung 55"" QLED 4K Q60D Smart TV (2024)",LOW_STOCK,2,0,0,2,2026-12-14,False,,2026-12-02T08:00:00+03:00
+P7001,JBL Flip 6,OUT_OF_STOCK,0,0,0,0,,False,Supplier has not confirmed a restock date yet.,2026-12-02T08:00:00+03:00
+P8001,Anker 737 Power Bank (PowerCore 24K),IN_STOCK,120,75,40,235,,False,,2026-12-02T08:00:00+03:00

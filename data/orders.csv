@@ -1,0 +1,13 @@
+﻿order_id,customer_name,customer_email,customer_phone,order_date,status,carrier,tracking_number,shipping_city,estimated_delivery,delivered_date,payment_method,total_sar,note,delay_reason,cancel_reason,return_reason,refund_status,refund_date,refund_eta
+ORD-50001,Ahmed Alharbi,ahmed.alharbi@example.com,+966500000101,2026-11-20,DELIVERED,SMSA,SMSA7700001,Riyadh,2026-11-23,2026-11-22,Mada,4799,,,,,,,
+ORD-50002,Sara Alqahtani,sara.q@example.com,+966500000102,2026-11-28,SHIPPED,Aramex,ARX5500002,Jeddah,2026-12-03,,Credit card,4748,,,,,,,
+ORD-50003,Faisal Alotaibi,faisal.o@example.com,+966500000103,2026-11-18,DELAYED,SPL,SPL3300003,Dammam,2026-11-22,,Apple Pay,1399,,Parcel held at sorting centre due to high volume.,,,,,
+ORD-50004,Noura Alshammari,noura.s@example.com,+966500000104,2026-12-01,PROCESSING,,,Riyadh,2026-12-05,,Tabby,3398,,,,,,,
+ORD-50005,Khalid Alzahrani,khalid.z@example.com,+966500000105,2026-11-25,OUT_FOR_DELIVERY,SMSA,SMSA7700005,Riyadh,2026-12-02,,Mada,2499,,,,,,,
+ORD-50006,Reem Aldosari,reem.d@example.com,+966500000106,2026-11-10,DELIVERED,Aramex,ARX5500006,Jeddah,2026-11-14,2026-11-13,Credit card,1149,,,,,,,
+ORD-50007,Omar Alghamdi,omar.g@example.com,+966500000107,2026-11-30,BACKORDERED,,,Riyadh,2026-12-23,,Credit card,7699,Pre-order; ships when stock arrives on 2026-12-20.,,,,,,
+ORD-50008,Lama Almutairi,lama.m@example.com,+966500000108,2026-11-15,CANCELLED,,,Mecca,,,Mada,949,,,Cancelled by customer,,REFUNDED,2026-11-20,
+ORD-50009,Abdullah Alsubaie,abdullah.s@example.com,+966500000109,2026-11-05,RETURNED,SMSA,SMSA7700009,Medina,2026-11-09,2026-11-08,Credit card,2199,,,,Screen flickering (defective),PENDING,,2026-12-06
+ORD-50010,Hessa Alanazi,hessa.a@example.com,+966500000110,2026-11-26,PARTIALLY_SHIPPED,Aramex,ARX5500010,Riyadh,2026-12-09,,Mada,1878,Xiaomi Smart Band 9 delivered; Samsung Galaxy Tab S9 FE ships after restock on 2026-12-08.,,,,,,
+ORD-50011,Yousef Albaqami,yousef.b@example.com,+966500000111,2026-11-12,DELIVERED,SPL,SPL3300011,Abha,2026-11-17,2026-11-16,Bank transfer,9499,,,,,,,
+ORD-50012,Maha Alrashid,maha.r@example.com,+966500000112,2026-11-22,LOST_IN_TRANSIT,SPL,SPL3300012,Taif,2026-11-26,,Apple Pay,998,Carrier investigation opened on 2026-11-30.,,,,,,

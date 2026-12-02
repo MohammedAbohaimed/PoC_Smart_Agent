@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+model_cache/
+run.log
+tickets_need_approved.csv
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
